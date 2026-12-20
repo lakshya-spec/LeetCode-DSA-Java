@@ -1,66 +1,87 @@
-<!-- Animated Header Banner -->
+<!-- Animated Hero Title -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=DSA%20%26%20LeetCode%20Journey&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Consistency%20%E2%80%A2%20Clean%20Code%20%E2%80%A2%20Java&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=34&duration=3000&pause=1000&color=FFA116&center=true&vCenter=true&width=750&height=65&lines=LEETCODE+DSA+VAULT;ALGORITHMS+%26+DATA+STRUCTURES;JAVA+PROBLEM+SOLVING+HUB" alt="Hero Title" />
 </p>
 
-<!-- Dynamic Typing Subtitle -->
+<!-- Animated Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=FFA116&center=true&vCenter=true&width=600&lines=Solving+DSA+Problems+Daily+in+Java+%E2%98%95;Tracking+Live+LeetCode+Progress+%F0%9F%93%88;Building+Strong+Algorithmic+Foundations+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Brute+Force+%E2%86%92+Better+%E2%86%92+Optimal+Solutions+%E2%9A%A1;100%25+Auto-Updating+Live+Progress+Tracker+%F0%9F%93%88;Engineered+in+Java+by+Lakshya+Srivastava+%E2%98%95" alt="Subtitle" />
 </p>
 
-<!-- Auto-Updating Badges -->
+<!-- Live Repository & Profile Badges -->
 <p align="center">
   <a href="https://leetcode.com/u/4oUaUS9T5B/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-4oUaUS9T5B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/github/last-commit/lakshya-spec/<REPO_NAME>?style=for-the-badge&color=2EA043&logo=git&logoColor=white" alt="Last Commit" />
-  <img src="https://img.shields.io/github/repo-size/lakshya-spec/<REPO_NAME>?style=for-the-badge&color=1F6FEB&logo=github&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/lakshya-spec/LeetCode-DSA-Java?style=for-the-badge&color=2EA043&logo=git&logoColor=white" alt="Last Commit" />
+  <img src="https://img.shields.io/github/repo-size/lakshya-spec/LeetCode-DSA-Java?style=for-the-badge&color=1F6FEB&logo=github&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/stars/lakshya-spec/LeetCode-DSA-Java?style=for-the-badge&color=F0B90B&logo=github&logoColor=white" alt="Stars" />
 </p>
 
 ---
 
-## 📊 Live LeetCode Tracker
+## 📖 About This Repository
 
-> *Everything below updates automatically from my LeetCode profile—no manual edits required.*
+Welcome to my **Data Structures & Algorithms (DSA)** engineering log. This repository is a live, structured archive of my daily LeetCode problem-solving journey in **Java**.
+
+Rather than just dumping accepted code, this repo focuses on:
+- **Pattern Recognition:** Grouping problems by underlying algorithmic patterns (Two Pointers, Sliding Window, DP, Graphs, etc.) rather than random problem numbers.
+- **Optimization Mindset:** Documenting the journey from naive brute-force approaches to optimal **Time $O(\cdot)$** and **Space $O(\cdot)$** complexity.
+- **Clean, Interview-Ready Java:** Writing readable, modular solutions with edge-case handling and complexity annotations.
+
+---
+
+## 📊 Live LeetCode Command Center
+
+> *Fully automated—stats, heatmap, and recent submissions sync live from LeetCode without manual README edits.*
 
 <p align="center">
   <a href="https://leetcode.com/u/4oUaUS9T5B/">
-    <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Heatmap & Stats" />
+    <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=nord&font=JetBrains%20Mono&ext=heatmap" width="49%" alt="LeetCode Heatmap" />
   </a>
-</p>
-
-<p align="center">
   <a href="https://leetcode.com/u/4oUaUS9T5B/">
-    <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=dark&font=JetBrains%20Mono&ext=activity" alt="LeetCode Recent Submissions" />
+    <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=nord&font=JetBrains%20Mono&ext=activity" width="49%" alt="LeetCode Recent Activity" />
   </a>
 </p>
 
 ---
 
-## 🧠 Topics Covered
+## 🧊 3D Dynamic Contribution Skyline
+
+> *Auto-generated 3D isometric graph of my daily coding activity (updates every 24 hours via GitHub Actions).*
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Arrays_%26_Hashing-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Two_Pointers-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Sliding_Window-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Stack_%26_Queue-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Linked_List-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Trees_%26_Graphs-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Dynamic_Programming-161B22?style=flat-square&logo=buffer&logoColor=58A6FF" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
 </p>
 
 ---
 
-## 📁 Repository Organization
+## 🗺️ DSA Pattern Mastery Matrix
 
-Solutions are grouped by topic/pattern in clean, self-contained **Java** files with time and space complexity notes:
+| Pattern / Topic | Core Techniques & Algorithms | Target Folder |
+| :--- | :--- | :--- |
+| **Arrays & Hashing** | Prefix Sum, HashMap, Frequency Counting, Kadane's | `📁 Arrays/` |
+| **Two Pointers** | Opposite Ends, Fast & Slow, Partitioning | `📁 Two-Pointers/` |
+| **Sliding Window** | Fixed & Variable Window, Monotonic Deque | `📁 Sliding-Window/` |
+| **Strings** | Anagrams, Palindromes, KMP / Rolling Hash | `📁 Strings/` |
+| **Stack & Queue** | Monotonic Stack, Next Greater Element, BFS | `📁 Stack-Queue/` |
+| **Linked List** | Reversal, Cycle Detection (Floyd's), Merge | `📁 Linked-List/` |
+| **Trees & Graphs** | DFS, BFS, Dijkstra, Topological Sort, Union-Find | `📁 Trees-Graphs/` |
+| **Dynamic Programming** | Memoization, Tabulation, Knapsack, LCS | `📁 Dynamic-Programming/` |
+
+---
+
+## 📁 Repository Architecture
 
 ```text
-📦 <LeetCode-DSA-Java>
+📦 LeetCode-DSA-Java
  ┣ 📂 Arrays
  ┣ 📂 Strings
  ┣ 📂 Two-Pointers
+ ┣ 📂 Sliding-Window
+ ┣ 📂 Stack-Queue
  ┣ 📂 Linked-List
- ┣ 📂 Trees
- ┗ 📂 Dynamic-Programming
+ ┣ 📂 Trees-Graphs
+ ┣ 📂 Dynamic-Programming
+ ┗ 📄 README.md
