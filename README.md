@@ -47,16 +47,6 @@ Rather than just dumping accepted code, this repo focuses on:
 
 ---
 
-## 🧊 3D Dynamic Contribution Skyline
-
-> *Auto-generated 3D isometric graph of my daily coding activity (updates every 24 hours via GitHub Actions).*
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
-</p>
-
----
-
 ## 🗺️ DSA Pattern Mastery Matrix
 
 | Pattern / Topic | Core Techniques & Algorithms | Target Folder |
