@@ -1,0 +1,44 @@
+name: Auto-Organize LeetCode Solutions
+
+on:
+  push:
+    branches: [ main ]
+
+# If LeetHub pushes multiple commits in a few seconds, only run on the latest one
+concurrency:
+  group: auto-organize-leetcode
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  organize:
+    # Prevent infinite loops from the bot's own commit
+    if: "!contains(github.event.head_commit.message, '[auto-organize]')"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run organizer script
+        run: python .github/scripts/organize.py
+
+      - name: Commit and push organized changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Organize LeetCode solutions & clean README [auto-organize]"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "Nothing to organize."
+          fi
