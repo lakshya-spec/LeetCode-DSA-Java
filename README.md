@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1929-concatenation-of-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1929-concatenation-of-array) |
+<!---LeetCode Topics End-->
