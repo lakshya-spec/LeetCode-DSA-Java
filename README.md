@@ -75,19 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0867-transpose-matrix](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0867-transpose-matrix) |
-## Matrix
-|  |
-| ------- |
-| [0867-transpose-matrix](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0867-transpose-matrix) |
-## Simulation
-|  |
-| ------- |
-| [0867-transpose-matrix](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0867-transpose-matrix) |
-<!---LeetCode Topics End-->
