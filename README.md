@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1672-richest-customer-wealth) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1672-richest-customer-wealth) |
+<!---LeetCode Topics End-->
