@@ -75,3 +75,11 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1470-shuffle-the-array](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1470-shuffle-the-array) |
+<!---LeetCode Topics End-->
