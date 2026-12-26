@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1572-matrix-diagonal-sum) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1572-matrix-diagonal-sum) |
+<!---LeetCode Topics End-->
