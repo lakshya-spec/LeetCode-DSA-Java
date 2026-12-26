@@ -75,15 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Two Pointers
-|  |
-| ------- |
-| [0125-valid-palindrome](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0125-valid-palindrome) |
-## String
-|  |
-| ------- |
-| [0125-valid-palindrome](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0125-valid-palindrome) |
-<!---LeetCode Topics End-->
