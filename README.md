@@ -75,11 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [0058-length-of-last-word](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0058-length-of-last-word) |
-<!---LeetCode Topics End-->
