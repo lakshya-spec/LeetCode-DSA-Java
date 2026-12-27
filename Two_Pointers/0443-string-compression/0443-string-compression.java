@@ -1,13 +1,7 @@
+import java.util.Arrays;
 class Solution {
-    public String convert(char[] chars){
-        StringBuilder str = new StringBuilder("");
-        for(int i =0; i<chars.length;i++){
-            str.append(chars[i]);
-        }
-        return str.toString();
-    };
     public int compress(char[] chars) {
-        String Str = convert(chars);
+        String Str = String.valueOf(chars);
         String newStr = "";
         for(int i =0; i<Str.length(); i++){
             Integer count = 1;
