@@ -75,3 +75,11 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [0709-to-lower-case](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0709-to-lower-case) |
+<!---LeetCode Topics End-->
