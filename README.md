@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0443-string-compression](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0443-string-compression) |
+## String
+|  |
+| ------- |
+| [0443-string-compression](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0443-string-compression) |
+<!---LeetCode Topics End-->
