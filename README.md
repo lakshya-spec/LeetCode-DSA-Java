@@ -75,3 +75,11 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0485-max-consecutive-ones](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0485-max-consecutive-ones) |
+<!---LeetCode Topics End-->
