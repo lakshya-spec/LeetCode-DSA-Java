@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0035-search-insert-position) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0035-search-insert-position) |
+<!---LeetCode Topics End-->
