@@ -75,15 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0704-binary-search](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0704-binary-search) |
-## Binary Search
-|  |
-| ------- |
-| [0704-binary-search](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0704-binary-search) |
-<!---LeetCode Topics End-->
