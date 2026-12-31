@@ -75,19 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0412-fizz-buzz](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0412-fizz-buzz) |
-## String
-|  |
-| ------- |
-| [0412-fizz-buzz](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0412-fizz-buzz) |
-## Simulation
-|  |
-| ------- |
-| [0412-fizz-buzz](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0412-fizz-buzz) |
-<!---LeetCode Topics End-->
