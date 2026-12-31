@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+## String
+|  |
+| ------- |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+<!---LeetCode Topics End-->
