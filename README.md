@@ -75,15 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Two Pointers
-|  |
-| ------- |
-| [0344-reverse-string](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0344-reverse-string) |
-## String
-|  |
-| ------- |
-| [0344-reverse-string](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0344-reverse-string) |
-<!---LeetCode Topics End-->
