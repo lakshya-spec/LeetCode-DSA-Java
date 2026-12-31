@@ -75,19 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2022-convert-1d-array-into-2d-array](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2022-convert-1d-array-into-2d-array) |
-## Matrix
-|  |
-| ------- |
-| [2022-convert-1d-array-into-2d-array](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2022-convert-1d-array-into-2d-array) |
-## Simulation
-|  |
-| ------- |
-| [2022-convert-1d-array-into-2d-array](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2022-convert-1d-array-into-2d-array) |
-<!---LeetCode Topics End-->
