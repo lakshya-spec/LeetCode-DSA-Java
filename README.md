@@ -75,23 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2974-minimum-number-game](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2974-minimum-number-game) |
-## Sorting
-|  |
-| ------- |
-| [2974-minimum-number-game](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2974-minimum-number-game) |
-## Heap (Priority Queue)
-|  |
-| ------- |
-| [2974-minimum-number-game](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2974-minimum-number-game) |
-## Simulation
-|  |
-| ------- |
-| [2974-minimum-number-game](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/2974-minimum-number-game) |
-<!---LeetCode Topics End-->
