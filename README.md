@@ -75,15 +75,3 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0066-plus-one](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0066-plus-one) |
-## Math
-|  |
-| ------- |
-| [0066-plus-one](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0066-plus-one) |
-<!---LeetCode Topics End-->
