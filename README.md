@@ -75,3 +75,15 @@ Rather than just dumping accepted code, this repo focuses on:
  ┣ 📂 Trees-Graphs
  ┣ 📂 Dynamic-Programming
  ┗ 📄 README.md
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0747-largest-number-at-least-twice-of-others) |
+## Sorting
+|  |
+| ------- |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/lakshya-spec/LeetCode-DSA-Java/tree/master/0747-largest-number-at-least-twice-of-others) |
+<!---LeetCode Topics End-->
